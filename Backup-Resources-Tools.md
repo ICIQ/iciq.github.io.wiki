@@ -4,6 +4,10 @@ http://www.jqwidgets.com/jquery-widgets-demo/demos/jqxtree/index.htm?(arctic)#de
 
 http://www.onezoom.org/software.htm
 
+http://www.dhtmlx.com/docs/products/dhtmlxTree/samples/11_json_support/01_pro_dyn_loading_json.html#code
+
+http://jquery-plugins.net/tag/treeview
+
 
 Entirely HTML/CSS/JS mindmap
 https://github.com/drichard/mindmaps
