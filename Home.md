@@ -2,10 +2,10 @@ Welcome to the Information, Computation, Intelligence and Quantum (ICIQ) open co
 
 Our community is open to everyone and is dedicated to the development of quantum information, computation and intelligence. We build this platform, initially, to sketch the roadmaps of implementing the next generation of quantum information processors, to call for collective endeavors to lower down the bar against accessing to knowledge, software/hardware tools and other resources to broaden our horizon, conduct rigorous researches and create promising products which can lead the future. How to realize these goals? The power is YOU! 
 
-Thank GitHub, Google+, other web service providers and open-source community for creating this convenient platform so that everyone is enabled to easily put invaluable influence to shape the future of this project and our community. With increasing features of GitHub and related tools, you are entitled to edit our webpages (http://iciq.github.io/ICIQ-Web/) and this wiki; you can issue wishlists, bugs or questions to our community builders; you can easily organize or participate group studies with unlimited amount of free resources... The list goes on. Below, we propose some how-tos for you to enjoy the benefits of this open community. If you have better ideas than what we are proposing here, please feel free to make your input by clicking "edit" button of this page and type in your input. Basically, all revisions will be version-controlled, and can be rolled-back if any change was believed misleading through discussions of this website developers. 
+Thank GitHub, Google+, other web service providers and open-source community for creating this convenient platform so that everyone is enabled to easily put invaluable influence to shape the future of this project and our community. With increasing features of GitHub and related tools, you are entitled to edit our webpages (http://iciq.github.io/ICIQ-Web/) and this wiki; you can issue wishlists, bugs or questions to our community builders; you can easily organize or participate group studies with unlimited amount of free resources... The benefits go on. Below, we propose some how-tos and an open wishlist for you to enjoy the benefits of this open community. If you have better ideas than what we are proposing here, please feel free to make your input by clicking "edit" button of this page and type in your input. Basically, all revisions will be version-controlled, and can be rolled-back if any change was believed misleading through discussions among project developers. Most importantly, we believe, through participating, everyone in our community can identify their benefits and enhance them. Now, the journey starts!
 
 ##  How to edit our ICIQ project website.
-As an open source community, all source codes of this website are accessible through the [repository](https://github.com/ICIQ/ICIQ-Web). There are two braches: one is the master branch which hosts the developing codes for the next release of ICIQ website and some templates; the other one is the hg-pages branch which hosts the current website source codes. 
+As an open source community, all source codes of this website are accessible through the [repository](https://github.com/ICIQ/ICIQ-Web). There are two braches: one is the master branch which hosts the developing codes for the next release of ICIQ website and some templates; the other one is the hg-pages branch which hosts the current website source codes. We use HTML **kickstart** as the template for our website. You can find the terminologies and instructions for editing the source codes on the [HTML Kickstart website](http://www.99lime.com/). 
 
 **(Need some description on the source code fold structure, and how to create a new page using our template.)**
 
@@ -16,7 +16,9 @@ You can edit the source codes either through a version-control software (current
 
 
 ## How to participate discussions on community posts through Google+ community. 
-Just visit our [ICIQ Google+ Community](https://plus.google.com/u/0/b/107578658308929247968/communities/112872767737673370045), join it and post your threads. The Google+ community is mainly used for discussing on recent news and community events, as well as sharing useful resources, conveniently.  
+Just visit our [ICIQ Google+ Community](https://plus.google.com/u/0/b/107578658308929247968/communities/112872767737673370045), join it and post your threads. The Google+ community is mainly used for discussing on recent news and community events, as well as sharing useful resources, conveniently. 
+
+Notice that everyone is welcome to create a new social network community, but to avoid diluting our information sources, we recommend to use our already established ICIQ Google+ Community which is also the largest G+ community in the related field (observed on Dec 26, 2013) as our main Google+ community. Besides, to avoid disturbing the mainstream of discussions in our ICIQ G+ community, you are welcome to create another social network group for some particular purpose such as for a study group on some subject. If you have created such a group, we suggest you to add a link to our ICIQ website or the main G+ community on your group page and to tell one of the main G+ community managers to add your group link to the main G+ community's announcement. We already have a group of volunteers to manage and advertize our community. In this way, we believe our community will grow healthily. 
 
 ## How to contribute your idea in terms of mindmaps. 
 In our community, we suppose communication ideas using mindmaps. We recommend you to use the open-source software [Freeplane](http://freeplane.sourceforge.net/‎) and the customized version [Docear](http://www.docear.org/) to create your mindmaps. Docear provides LaTex math formulas and BibTex references supports which is handy for academic usage. If you want to share your mindmap in our community webpage, you should do the following:
@@ -30,8 +32,19 @@ Only in this way, you can easily update your mindmap easily on your local comput
 If you do want to avoid creating a separate repository, ... 
 **(Need to discuss all of these procedures...)**
 
-## How to create or participate a group study.
+Once you have made a big update of the mindmap to the main website, we suggest you to announce your contribution in the ICIQ Google+ Community in order to let our members notice the change.
 
+## How to create or participate a group study.
+To participate a group study, please check our group study page to see if there has been a group page and a group of people carrying on group studies in the topic you care about. If such a group page exists, there should be shared materials, links and approaches to join them on the corresponding page. Follow their instruction, you can then enjoy the interaction with that group of people for studying new knowledge.
+
+If there is no existing study group on your target subject, and you want to create one among our community, you can easily create one using the template we have provided in the repository. Be sure to upload your page onto the gh-pages branch or tell our website developers about your attempt, our website developers will help you finish up all the other technical details. We encourage you to include a logo icon and a sensible name for your study group, and make a link to your page on our ICIQ main page. To main a good study group, we suggest you to include at least the following content in your group study page:
+* materials and target that the group or at least the leaders of the group want to go through or reach during the study period;
+* a tentative schedule that you decide the group should stick to;
+* at least one feasible communication method for the group, such as emaillist, Google+ community, Yahoo group, Skype, QQ or even Google Hangout.
+
+If you just want to run a tentative group, and are not sure if people would like to join you, you can run a tentative group without a fixed schedule. In that case, do share some ideas and materials that can attract people who are interested in joining you, as well as provide a contact information. We always welcome related study groups to find a home in our community, no matter who is going to lead it or how mature the organization format is. Just let our members know if you would like to run one, maybe 
+
+To run a study group online is  
 ## How to add some other content, such as your blog, onto our community webpage. 
 
 ## How to become an ICIQ community open-source project developer.
