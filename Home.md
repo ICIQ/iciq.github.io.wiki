@@ -42,10 +42,17 @@ If there is no existing study group on your target subject, and you want to crea
 * a tentative schedule that you decide the group should stick to;
 * at least one feasible communication method for the group, such as emaillist, Google+ community, Yahoo group, Skype, QQ or even Google Hangout.
 
+
+To run an open study group online may not be an easy job, yet you will enjoy the pleasure of cracking challenges and learning from people. To fully extend the potential of a study group, you may also want to consider the following facts: 
+* People may join you at random time. So, it is better to leave some records online so that they can catch up you.
+* Learning is an infinity loop. So, be prepared to go over some advanced learning materials after a round of study period, and leave some common wealth for people who want to run it for the second time.
+* There may have already been some open courses online. So, best use their resources and interact with people there.
+
 If you just want to run a tentative group, and are not sure if people would like to join you, you can run a tentative group without a fixed schedule. In that case, do share some ideas and materials that can attract people who are interested in joining you, as well as provide a contact information. We always welcome related study groups to find a home in our community, no matter who is going to lead it or how mature the organization format is. Just let our members know if you would like to run one, maybe 
 
-To run a study group online is  
+
 ## How to add some other content, such as your blog, onto our community webpage. 
+Click the blog and public pages link, and add your information there by editing the webpage source codes. You are welcome to share useful links and your own pages through the community public pages. Our readers will judge if your page fit their tastes. However, our readers will also report unrelated links to the website developers, and hence some content could be deleted or re-edited. Just be mindful and respect to our community members when you edit our website pages.
 
 ## How to become an ICIQ community open-source project developer.
 
