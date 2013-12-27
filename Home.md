@@ -9,12 +9,10 @@ Our How-to list:
 1. [How to edit ICIQ project webpages.](https://github.com/ICIQ/ICIQ-Web/wiki/editWebsite)
 2. [How to participate discussions on community posts through Google+ community.](https://github.com/ICIQ/ICIQ-Web/wiki/Social-Network-Groups)
 3. [How to contribute your idea in terms of mindmaps. ](https://github.com/ICIQ/ICIQ-Web/wiki/Add-ideas-with-mindmaps)
-4. [How to create or participate a group study.](https://github.com/ICIQ/ICIQ-Web/wiki/Group-studies)
+4. [How to create or participate a study group.](https://github.com/ICIQ/ICIQ-Web/wiki/Group-studies)
+5. [How to add some other content, such as your blog, into our community webpage.](https://github.com/ICIQ/iciq.github.io/wiki/Add-other-pages)
 
 
-
-## How to add some other content, such as your blog, onto our community webpage. 
-Click the blog and public pages link, and add your information there by editing the webpage source codes. You are welcome to share useful links and your own pages through the community public pages. Our readers will judge if your page fit their tastes. However, our readers will also report unrelated links to the website developers, and hence some content could be deleted or re-edited. Just be mindful and respect to our community members when you edit our website pages.
 
 ## How to become an ICIQ community open-source project developer.
 We have created a GitHub open-source organization called ICIQ. You can shoot an email to (iciqproject AT gmail DOT com) with your GitHub user name, the reason you want to join ICIQ developer's team and some expected roles in the developer's team, so that the managers of ICIQ will invite you to our ICIQ developer team. After that, you can either help maintaining ICIQ website or start an open-source project of ICIQ, or even have the right to manage all projects within ICIQ organization. By having the management right to some project in ICIQ, you may receive emails if there is a change or pull request for the project you are managing, depending on your GitHub setting. You can overview all our open projects on [ICIQ homepage](https://github.com/ICIQ). You will have right to accept or deny pull request on your projects. We trust you and always welcome your contributions to our open community. 
