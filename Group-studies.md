@@ -1,4 +1,4 @@
-# How to create or participate a group study.
+# How to create or participate a study group.
 To participate a group study, please check our group study page to see if there has been a group page and a group of people carrying on group studies in the topic you care about. If such a group page exists, there should be shared materials, links and approaches to join them on the corresponding page. Follow their instruction, you can then enjoy the interaction with that group of people for studying new knowledge.
 
 If there is no existing study group on your target subject, and you want to create one among our community, you can easily create one using the template we have provided in the repository. Be sure to upload your page onto the gh-pages branch or tell our website developers about your attempt, our website developers will help you finish up all the other technical details. We encourage you to include a logo icon and a sensible name for your study group, and make a link to your page on our ICIQ main page. To main a good study group, we suggest you to include at least the following content in your group study page:
