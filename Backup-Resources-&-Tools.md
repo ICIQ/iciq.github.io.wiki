@@ -8,6 +8,10 @@ http://www.dhtmlx.com/docs/products/dhtmlxTree/samples/11_json_support/01_pro_dy
 
 http://jquery-plugins.net/tag/treeview
 
+
+https://github.com/almende/chap-links-library
+
+
 Not so appealing ones
 
 http://wwwendt.de/tech/dynatree/doc/dynatree-doc.html#h2
