@@ -6,13 +6,10 @@ Thank GitHub, Google+, other web service providers and open-source community for
 
 Our How-to list:
 
-1. [How to edit ICIQ project webpages.](https://github.com/ICIQ/ICIQ-Web/wiki/editWebsite).
+1. [How to edit ICIQ project webpages.](https://github.com/ICIQ/ICIQ-Web/wiki/editWebsite)
+2. [How to participate discussions on community posts through Google+ community.](https://github.com/ICIQ/ICIQ-Web/wiki/Social-Network-Groups)
 
 
-## How to participate discussions on community posts through Google+ community. 
-Just visit our [ICIQ Google+ Community](https://plus.google.com/u/0/b/107578658308929247968/communities/112872767737673370045), join it and post your threads. The Google+ community is mainly used for discussing on recent news and community events, as well as sharing useful resources, conveniently. 
-
-Notice that everyone is welcome to create a new social network community, but to avoid diluting our information sources, we recommend to use our already established ICIQ Google+ Community which is also the largest G+ community in the related field (observed on Dec 26, 2013) as our main Google+ community. Besides, to avoid disturbing the mainstream of discussions in our ICIQ G+ community, you are welcome to create another social network group for some particular purpose such as for a study group on some subject. If you have created such a group, we suggest you to add a link to our ICIQ website or the main G+ community on your group page and to tell one of the main G+ community managers to add your group link to the main G+ community's announcement. We already have a group of volunteers to manage and advertize our community. In this way, we believe our community will grow healthily. 
 
 ## How to contribute your idea in terms of mindmaps. 
 In our community, we suppose communication ideas using mindmaps. We recommend you to use the open-source software [Freeplane](http://freeplane.sourceforge.net/‎) and the customized version [Docear](http://www.docear.org/) to create your mindmaps. Docear provides LaTex math formulas and BibTex references supports which is handy for academic usage. If you want to share your mindmap in our community webpage, you should do the following:
