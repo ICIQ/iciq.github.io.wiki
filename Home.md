@@ -9,26 +9,8 @@ Our How-to list:
 1. [How to edit ICIQ project webpages.](https://github.com/ICIQ/ICIQ-Web/wiki/editWebsite)
 2. [How to participate discussions on community posts through Google+ community.](https://github.com/ICIQ/ICIQ-Web/wiki/Social-Network-Groups)
 3. [How to contribute your idea in terms of mindmaps. ](https://github.com/ICIQ/ICIQ-Web/wiki/Add-ideas-with-mindmaps)
+4. [How to create or participate a group study.](https://github.com/ICIQ/ICIQ-Web/wiki/Group-studies)
 
-
-
-
-
-## How to create or participate a group study.
-To participate a group study, please check our group study page to see if there has been a group page and a group of people carrying on group studies in the topic you care about. If such a group page exists, there should be shared materials, links and approaches to join them on the corresponding page. Follow their instruction, you can then enjoy the interaction with that group of people for studying new knowledge.
-
-If there is no existing study group on your target subject, and you want to create one among our community, you can easily create one using the template we have provided in the repository. Be sure to upload your page onto the gh-pages branch or tell our website developers about your attempt, our website developers will help you finish up all the other technical details. We encourage you to include a logo icon and a sensible name for your study group, and make a link to your page on our ICIQ main page. To main a good study group, we suggest you to include at least the following content in your group study page:
-* materials and target that the group or at least the leaders of the group want to go through or reach during the study period;
-* a tentative schedule that you decide the group should stick to;
-* at least one feasible communication method for the group, such as emaillist, Google+ community, Yahoo group, Skype, QQ or even Google Hangout.
-
-
-To run an open study group online may not be an easy job, yet you will enjoy the pleasure of cracking challenges and learning from people. To fully extend the potential of a study group, you may also want to consider the following facts: 
-* People may join you at random time. So, it is better to leave some records online so that they can catch up you.
-* Learning is an infinity loop. So, be prepared to go over some advanced learning materials after a round of study period, and leave some common wealth for people who want to run it for the second time.
-* There may have already been some open courses online. So, best use their resources and interact with people there.
-
-If you just want to run a tentative group, and are not sure if people would like to join you, you can run a tentative group without a fixed schedule. In that case, do share some ideas and materials that can attract people who are interested in joining you, as well as provide a contact information. We always welcome related study groups to find a home in our community, no matter who is going to lead it or how mature the organization format is. Just let our members know if you would like to run one, maybe 
 
 
 ## How to add some other content, such as your blog, onto our community webpage. 
