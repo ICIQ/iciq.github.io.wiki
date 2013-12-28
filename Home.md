@@ -16,11 +16,14 @@ Our How-to list:
 8. [How to spread the word.](https://github.com/ICIQ/iciq.github.io/wiki/Spread-the-word)
 
 Here are some general policies on taking part in our community activities:
-* On bringing in new resources: 
-* On editing website content:
-* On taking part in group study and discussing with people: 
+* On bringing in new resources: avoid repeating works that have been done; open-source/free-resources/links first; if you cannot use links, use copyright-free resources or at least require permission before using; ask developers, if anything is unclear...
+* On editing website content: basically, the [wikipedia's editing policy](http://en.wikipedia.org/wiki/Wikipedia:Editing_policy) applies to our case--verifiable, neutral, avoid replication and pay attention to copyright issue. The main difference from wikipeida editing is that we allow original research or ideas to be demonstrated here. 
+* On taking part in group study and discussing with people: respect each other, no personal attack, avoid spamming, some other common sense principles...
 
-As an open community, we are always looking for volunteers to join our administration team and ICIQ community project developing team. Currently, we wish we can have more people to improve the following aspects:
+As an open community, we are always looking for volunteers to join our administration team and ICIQ community project developing team. Currently, we wish we can have more people to improve but not limited to the following aspects:
 * implementing a better platform for exchanging ideas and follow up progresses in the very broad field of science and technology in Information, Computation and Artificial Intelligence--referring to both the classical version and the quantum version, but more weight on the quantum version. 
 * building a better workflow and platform for group studies crossing borders of countries. 
-* having more nominations on helpful open-source projects...
+* having more nominations on helpful open-source projects and linked resources.
+* adding more people who would like to manage our open projects, website, Google+page and community and other social media...
+
+If you would like to help us reach any one of the goals mentioned above and beyond, please consider reach us at (iciqproject AT gmail DOT com). Thanks! 
