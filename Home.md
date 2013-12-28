@@ -8,7 +8,8 @@ Our How-to list:
 
 1. [How to edit ICIQ project webpages.](https://github.com/ICIQ/ICIQ-Web/wiki/editWebsite)
 2. [How to participate discussions on community posts through Google+ community.](https://github.com/ICIQ/ICIQ-Web/wiki/Social-Network-Groups)
-3. [How to contribute your idea in terms of mindmaps. ](https://github.com/ICIQ/ICIQ-Web/wiki/Add-ideas-with-mindmaps)
+3. [How to download source codes or project packages.](https://github.com/ICIQ/iciq.github.io/wiki/Download-packages)
+3. [How to contribute your idea in terms of mindmaps. ](https://github.com/ICIQ/iciq.github.io/wiki/Add-ideas-with-mindmaps)
 4. [How to create or participate a study group.](https://github.com/ICIQ/ICIQ-Web/wiki/Group-studies)
 5. [How to add some other content, such as your blog, into our community webpage.](https://github.com/ICIQ/iciq.github.io/wiki/Add-other-pages)
 6. [How to become an ICIQ community open-source project developer.](https://github.com/ICIQ/iciq.github.io/wiki/For-ICIQ-open-source-project-developers)
