@@ -13,6 +13,6 @@ Our How-to list:
 5. [How to add some other content, such as your blog, into our community webpage.](https://github.com/ICIQ/iciq.github.io/wiki/Add-other-pages)
 6. [How to become an ICIQ community open-source project developer.](https://github.com/ICIQ/iciq.github.io/wiki/For-ICIQ-open-source-project-developers)
 7. [How to leave feedback or ask questions to ICIQ developers.](https://github.com/ICIQ/iciq.github.io/wiki/Feedback-and-issues)
+8. [How to spread the word.](https://github.com/ICIQ/iciq.github.io/wiki/Spread-the-word)
 
 
-## How to spread the word to bring in fresh blood.
