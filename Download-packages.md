@@ -5,4 +5,5 @@ Usually, you can download any GitHub source codes by clicking the "Download" but
 **(Some details may be here)**
 
 Some tutorials:
+* [GitHub help documents](https://help.github.com/).
 * [Download through Fork.](https://help.github.com/articles/fork-a-repo)
