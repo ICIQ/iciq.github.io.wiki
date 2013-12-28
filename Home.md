@@ -15,4 +15,12 @@ Our How-to list:
 7. [How to leave feedback or ask questions to ICIQ developers.](https://github.com/ICIQ/iciq.github.io/wiki/Feedback-and-issues)
 8. [How to spread the word.](https://github.com/ICIQ/iciq.github.io/wiki/Spread-the-word)
 
+Here are some general policies on taking part in our community activities:
+* On bringing in new resources: 
+* On editing website content:
+* On taking part in group study and discussing with people: 
 
+As an open community, we are always looking for volunteers to join our administration team and ICIQ community project developing team. Currently, we wish we can have more people to improve the following aspects:
+* implementing a better platform for exchanging ideas and follow up progresses in the very broad field of science and technology in Information, Computation and Artificial Intelligence--referring to both the classical version and the quantum version, but more weight on the quantum version. 
+* building a better workflow and platform for group studies crossing borders of countries. 
+* having more nominations on helpful open-source projects...
