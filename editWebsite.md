@@ -6,7 +6,6 @@ You can edit the source codes either through a version-control software (current
 
 ([Bracket](http://brackets.io/) is a nice front-end editor.)
 
-**(Need some description on the source code fold structure, and how to create a new page using our template.)**
 
 ## Directory Structure
 
@@ -17,8 +16,6 @@ Directory structure of this repo:
 ## Create New Pages
 
 We also created a template folder for the templates used in these webpages. Pages added should use the templates.
-
-**(Need some brief instructions of using those editors.)**
 
 Source code comments are shown in template.html. Read the comments first before creating a new page.
 
