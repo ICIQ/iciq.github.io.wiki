@@ -4,6 +4,32 @@ As an open source community, all source codes of this website are accessible thr
 
 **(Need some description on the source code fold structure, and how to create a new page using our template.)**
 
+## Directory Structure
+
+Directory structure of this repo is set to the following.
+
++.
++--index.html
++--indexStyle.css  // style for index.html
++--observe.html
++--entangle.html
++--style.css  // style for all pages
++--css // css folder inherited from HTML KickStart
++------XXXXX //some structure from HTML KickStart
++--js // js folder from HTML KickStart
++------XXXXX //some files from HTML KickStart
++--images  // images for pages in root folder
++------ XXXXX //image files
++--mindmaps // folder for mindmaps
++------ XXXXX // mindmaps
++--observe // substructure for observe
++------ XXXXXX
++--entangle  // 
++------XXXXXX // structure of entangle
++--License.md
++--README.md
+
+
 You can edit the source codes either through a version-control software (currently we use Git) or GitHub online editor. 
 
 **(Need some brief instructions of using those editors.)**
