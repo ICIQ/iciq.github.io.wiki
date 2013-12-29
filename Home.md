@@ -9,12 +9,13 @@ Our How-to list:
 1. [How to edit ICIQ project webpages.](https://github.com/ICIQ/ICIQ-Web/wiki/editWebsite)
 2. [How to participate discussions on community posts through Google+ community.](https://github.com/ICIQ/ICIQ-Web/wiki/Social-Network-Groups)
 3. [How to download source codes or project packages.](https://github.com/ICIQ/iciq.github.io/wiki/Download-packages)
-3. [How to contribute your idea in terms of mindmaps. ](https://github.com/ICIQ/iciq.github.io/wiki/Add-ideas-with-mindmaps)
-4. [How to create or participate a study group.](https://github.com/ICIQ/ICIQ-Web/wiki/Group-studies)
-5. [How to add some other content, such as your blog, into our community webpage.](https://github.com/ICIQ/iciq.github.io/wiki/Add-other-pages)
-6. [How to become an ICIQ community open-source project developer.](https://github.com/ICIQ/iciq.github.io/wiki/For-ICIQ-open-source-project-developers)
-7. [How to leave feedback or ask questions to ICIQ developers.](https://github.com/ICIQ/iciq.github.io/wiki/Feedback-and-issues)
-8. [How to spread the word.](https://github.com/ICIQ/iciq.github.io/wiki/Spread-the-word)
+4. [How to contribute your idea in terms of mindmaps. ](https://github.com/ICIQ/iciq.github.io/wiki/Add-ideas-with-mindmaps)
+5. [How to create or participate a study group.](https://github.com/ICIQ/ICIQ-Web/wiki/Group-studies)
+6. [How to add some other content, such as your blog, into our community webpage.](https://github.com/ICIQ/iciq.github.io/wiki/Add-other-pages)
+7. [How to give/invite a talk or organize any other interactive activities among the community.](https://github.com/ICIQ/iciq.github.io/wiki/Interactive-activities)
+8. [How to become an ICIQ community open-source project developer.](https://github.com/ICIQ/iciq.github.io/wiki/For-ICIQ-open-source-project-developers)
+9. [How to leave feedback or ask questions to ICIQ developers.](https://github.com/ICIQ/iciq.github.io/wiki/Feedback-and-issues)
+10. [How to spread the word.](https://github.com/ICIQ/iciq.github.io/wiki/Spread-the-word)
 
 Here are some general policies on taking part in our community activities:
 * On bringing in new resources: avoid repeating works that have been done; open-source/free-resources/links first; if you cannot use links, use copyright-free resources or at least require permission before using; ask developers, if anything is unclear...
