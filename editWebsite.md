@@ -18,9 +18,9 @@ Directory structure of this repo:
 We also created a template folder for the templates used in these webpages. Pages added should use the templates. Simply copy all files in **template** folder and paste them in the folder in use. Now that you have that template, several things need to be done.
 
 * Change the page title ("PageTitleHere"). 
-`<title>PageTitleHere | ICIQ - Information, Computation & Intelligence and Quantum</title>` 
+`<title>PageTitleHere | ICIQ - Information, Computation, Intelligence and Quantum</title>` 
 * Change description or meta data if you like.
-* Add links to menu if this is a top level page. (DO NOT Create top level pages without discussing with others. All pages needs modification if top level pages are added. ALL!) 
+* Add links to menu if this is a top level page. (DO NOT Create top level pages without discussing with others. All pages need modification if top level pages are added.) In the menu part, `class="current"` means the associated menu button will be highlighted on that page. Move current highlight to a proper menu depending on what submenu you are working on. 
 * Add contents to pages. Use the snippets in template.html and [HTML KickStart](http://www.99lime.com/elements/).
 
 Source code comments are shown in template.html. Read the comments first before creating a new page.
