@@ -6,28 +6,10 @@ As an open source community, all source codes of this website are accessible thr
 
 ## Directory Structure
 
-Directory structure of this repo is set to the following.
+Directory structure of this repo:
 
-+.
-+--index.html
-+--indexStyle.css  // style for index.html
-+--observe.html
-+--entangle.html
-+--style.css  // style for all pages
-+--css // css folder inherited from HTML KickStart
-+------XXXXX //some structure from HTML KickStart
-+--js // js folder from HTML KickStart
-+------XXXXX //some files from HTML KickStart
-+--images  // images for pages in root folder
-+------ XXXXX //image files
-+--mindmaps // folder for mindmaps
-+------ XXXXX // mindmaps
-+--observe // substructure for observe
-+------ XXXXXX
-+--entangle  // 
-+------XXXXXX // structure of entangle
-+--License.md
-+--README.md
+![Directory](http://multiverse.lamost.org/blog/wp-content/uploads/2013/12/2013-12-29-120240.png)
+
 
 
 You can edit the source codes either through a version-control software (currently we use Git) or GitHub online editor. 
