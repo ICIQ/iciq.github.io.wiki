@@ -10,9 +10,10 @@ Directory structure of this repo:
 
 ![Directory](http://multiverse.lamost.org/blog/wp-content/uploads/2013/12/2013-12-29-120240.png)
 
+We also created a template folder for the templates used in these webpages. Pages added should use the templates.
 
-
-You can edit the source codes either through a version-control software (currently we use Git) or GitHub online editor. 
+You can edit the source codes either through a version-control software (currently we use Git) or GitHub online editor. (DO NOT EDIT HTML/CSS/JS if you are not sure what you are doing.)
 
 **(Need some brief instructions of using those editors.)**
 
+Source code comments are shown in template.html. Read the comments first before creating a new page.
