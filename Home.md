@@ -28,4 +28,4 @@ As an open community, we are always looking for volunteers to join our administr
 * having more nominations on helpful open-source projects and linked resources.
 * adding more people who would like to manage our open projects, website, Google+page and community and other social media...
 
-If you would like to help us reach any one of the goals mentioned above and beyond, please consider reach us at (iciqproject AT gmail DOT com). Thanks! 
+If you would like to help us reach any one of the goals mentioned above and beyond, please consider reach us at (iciqproject AT gmail DOT com) or our ["issues"](https://github.com/ICIQ/iciq.github.io/issues) page. Thanks! 
