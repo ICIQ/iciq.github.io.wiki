@@ -20,6 +20,7 @@ root direction is used for webpages shown or basic elements on the frontpage (ho
 **css** and **js** are style and javescript codes for decorating the website.
 
 **Entangle** folder hosts all subpages linked in entangle.html page. **Observe** folder may be set up if there are linked subpages on the observe.html page.
+**template** is where the template page files are stored. Only the html file is needed for creating a new page (see the next part). 
 
 ![Directory](http://multiverse.lamost.org/blog/wp-content/uploads/2013/12/2013-12-29-120240.png)
 
