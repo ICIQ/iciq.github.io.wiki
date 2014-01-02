@@ -4,7 +4,7 @@ As an open source community, all source codes of this website are accessible thr
 
 You can edit the source codes either through a version-control software (currently we use Git) or GitHub online editor. (DO NOT EDIT HTML/CSS/JS if you are not sure what you are doing.)
 
-([Bracket](http://brackets.io/) is a nice front-end editor.)
+([Brackets](http://brackets.io/) is a nice front-end editor.)
 
 
 ## Directory Structure
