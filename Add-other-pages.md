@@ -6,7 +6,7 @@ Besides, we welcome new observations and creativity to add in more functions and
 Usually, we can discuss deleting links among "issue" posts. We would like to keep links associated with high-quality websites, but not to collect all related links and to add on our pages. 
 
 # Links to Be Added to Website
-If you don't want to edit the pages by your self, you can either announce it through the "issue" page, or add your preferred links below. Our developers will check this page occasionally. 
+If you don't want to edit the pages by your self, you can either announce it through the "issue" page, or add your preferred links below and start a new issue in the repo. Our developers will check this page occasionally. 
 
 [Example](http://iciq.github.io/): Description here.
 
